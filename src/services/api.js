@@ -2,7 +2,7 @@ const API_KEY = import.meta.env.VITE_FOOTBALL_API_KEY
 const ODDS_API_KEY = import.meta.env.VITE_ODDS_API_KEY
 const isDev = import.meta.env.DEV
 
-// In production, use serverless function; in dev, use Vite proxy
+// In production, use Netlify function; in dev, use Vite proxy
 const FOOTBALL_API_URL = isDev ? '/api/v4' : '/api/football'
 const ODDS_API_URL = 'https://api.the-odds-api.com/v4'
 

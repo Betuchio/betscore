@@ -6,7 +6,7 @@ function Header() {
           <svg viewBox="0 0 24 24" fill="currentColor">
             <circle cx="12" cy="12" r="10" />
           </svg>
-          <span>LiveScore</span>
+          <span>BetScore</span>
         </div>
         <nav className="nav">
           <a href="#" className="nav-link active">Football</a>
